@@ -39,7 +39,7 @@ def performance_matrix(
     for actual, predict in zip(true, predictions):
         if predict == 1 and actual == 1:
             tp += 1
-        if predict == 1 and actual == 1:
+        if predict == 1 and actual == 0:
             fp += 1
         if predict == 0 and actual == 1:
             fn += 1
