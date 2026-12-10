@@ -11,3 +11,6 @@ site/resources/
 # Python env and built site
 .venv/
 site/
+
+# Charts
+includes/charts/
