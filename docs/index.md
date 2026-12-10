@@ -2,6 +2,10 @@
 icon: lucide/rocket
 ---
 
+# Goal
+
+Refamiliarise myself with the foundations of data science that I no longer use day-to-day.
+
 # Datasets
 
-The examples use two small medical datasets. See [Datasets](datasets.md) for sources and licences.
+See [Datasets](datasets.md) for sources and licences.
