@@ -16,6 +16,7 @@ dev = [
     "ipykernel>=7.4.0",
     "pre-commit>=4.7.0",
     "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
     "zensical>=0.1.6",
 ]
 
