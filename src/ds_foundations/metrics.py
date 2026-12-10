@@ -56,9 +56,23 @@ def calculate_recall(tp: int, fn: int) -> float:
     """Calculate the recall of a model's predictions."""
     return tp / (tp + fn)
 
-def calculate_f1_score(tp: int, fp:int, fn: int, tn: int) -> float:
+def calculate_f1_score(tp: int, fp: int, fn: int) -> float:
     """Return the f1 score from the output of performance_matrix."""
     precision = calculate_precision(tp, fp)
     recall = calculate_recall(tp, fn)
 
     return (2 * precision * recall) / (precision + recall)
+
+def calculate_fbeta_score(tp: int, fp: int, fn: int, beta: float) -> float:
+    """Return the fbeta score from the output of performance_matrix."""
+    # Errors to consider: 
+    #   division by zero if tp is zero
+    #   validating if beta is positive
+
+    precision = calculate_precision(tp, fp)
+    recall = calculate_recall(tp, fn)
+
+    num = (1 + beta ** 2) * precision * recall
+    den = ((beta ** 2) * precision) + recall
+
+    return num / den
